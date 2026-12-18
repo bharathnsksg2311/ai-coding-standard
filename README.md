@@ -1,3 +1,4 @@
+```text
 .agents/
 └── skills/
     ├── coding-standards/
